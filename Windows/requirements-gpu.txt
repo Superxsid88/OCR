@@ -1,0 +1,12 @@
+# Install PyTorch with CUDA 12.1 wheels first:
+#   pip install --index-url https://download.pytorch.org/whl/cu121 torch torchvision torchaudio
+transformers>=4.45
+accelerate>=0.34
+safetensors>=0.4.5
+bitsandbytes==0.43.3
+fastapi
+uvicorn[standard]
+pillow
+streamlit
+python-dateutil
+text2num==2.5.0
